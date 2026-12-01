@@ -1,0 +1,15 @@
+name: Windows 10 Virtual PC
+
+on:
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 360
+
+    steps:
+      - name: Iniciar Windows
+        run: |
+          echo "Windows 10 virtual iniciado"
+          systeminfo
